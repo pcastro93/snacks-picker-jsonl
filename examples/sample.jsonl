@@ -1,0 +1,25 @@
+{"ts": "2026-11-27T09:00:01Z", "level": "info", "msg": "server started", "port": 8080, "env": "production"}
+{"ts": "2026-11-27T09:00:02Z", "level": "debug", "msg": "loaded config", "config": {"db": {"host": "db.internal", "pool": 10}, "cache": {"ttl": 300, "enabled": true}}}
+{"ts": "2026-11-27T09:00:05Z", "level": "info", "msg": "request", "method": "GET", "path": "/api/users", "status": 200, "ms": 12.4}
+{"ts": "2026-11-27T09:00:06Z", "level": "warn", "msg": "slow query", "query": "SELECT * FROM orders WHERE user_id = ?", "ms": 1840, "params": [42]}
+{"ts": "2026-11-27T09:00:09Z", "level": "error", "msg": "payment failed", "order_id": "ord_8812", "error": {"code": "card_declined", "retryable": false, "details": null}}
+{"event": "chat.message", "room": "general", "user": {"id": 7, "name": "Zoë"}, "text": "Bom dia, pessoal! ☕", "reactions": ["👍", "🎉"]}
+{"event": "chat.message", "room": "general", "user": {"id": 9, "name": "李雷"}, "text": "早上好!", "reactions": []}
+{"event": "chat.join", "room": "dev", "user": {"id": 12, "name": "Ana"}, "ts": "2026-11-27T09:01:10Z"}
+{"event": "chat.typing", "room": "dev", "user": {"id": 12, "name": "Ana"}}
+{"ts": "2026-11-27T09:01:15Z", "level": "info", "msg": "cache miss", "key": "user:42:profile", "tags": ["user", "profile", "v2"]}
+{"ts": "2026-11-27T09:01:20Z", "level": "info", "msg": "job enqueued", "job": {"id": "j-301", "queue": "emails", "args": ["welcome", {"to": "ana@example.com", "vars": {"first_name": "Ana"}}], "attempts": 0}}
+{"ts": "2026-11-27T09:01:31Z", "level": "warn", "msg": "deprecated endpoint", "path": "/v1/legacy", "caller": null}
+{"ts": "2026-11-27T09:01:40Z", "level": "info", "msg": "metrics", "cpu": 0.37, "mem_mb": 512, "disk": {"/": 0.81, "/data": 0.42}, "latency_p99": [12, 15, 13, 40, 18, 22, 19, 17]}
+{"ts":"2026-11-27T09:01:55Z","level":"info","msg":"truncated line, missing brace"
+{"ts": "2026-11-27T09:02:03Z", "level": "error", "msg": "unhandled exception", "stack": ["at handler (app.js:42:13)", "at Layer.handle (router/layer.js:95:5)", "at next (router/route.js:144:13)"]}
+{"event": "chat.message", "room": "dev", "user": {"id": 12, "name": "Ana"}, "text": "deploy done ✅", "edited": false, "reply_to": null}
+{"ts": "2026-11-27T09:02:30Z", "level": "info", "msg": "user login", "user_id": 42, "ip": "203.0.113.7", "geo": {"country": "BR", "city": "São Paulo", "lat": -23.55, "lon": -46.63}}
+{"ts": "2026-11-27T09:02:41Z", "level": "debug", "msg": "feature flags", "flags": {"new_ui": true, "beta_search": false, "rollout": {"pct": 25, "cohorts": ["a", "c"]}}}
+{"ts": "2026-11-27T09:03:00Z", "level": "info", "msg": "request", "method": "POST", "path": "/api/orders", "status": 201, "ms": 88.1, "body": {"items": [{"sku": "A-1", "qty": 2}, {"sku": "B-7", "qty": 1}], "coupon": null}}
+{"ts": "2026-11-27T09:03:12Z", "level": "info", "msg": "long payload", "payload": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ", "tags": ["long", "truncation-demo"]}
+{"event": "chat.leave", "room": "general", "user": {"id": 9, "name": "李雷"}}
+{"ts": "2026-11-27T09:03:44Z", "level": "fatal", "msg": "out of memory", "pid": 4121, "restart": true}
+{"ts": "2026-11-27T09:03:50Z", "level": "info", "msg": "server started", "port": 8080, "env": "production", "version": "1.4.2"}
+{"event": "chat.message", "room": "random", "user": {"id": 3, "name": "Émile"}, "text": "café ☕ > thé", "attachments": [{"type": "image", "url": "https://example.com/i/1.png", "size": 20480}]}
+{"ts": "2026-11-27T09:04:10Z", "level": "info", "msg": "shutdown", "reason": null, "uptime_s": 250}
