@@ -2,7 +2,7 @@
 
 A [snacks.nvim](https://github.com/folke/snacks.nvim) picker for JSONL / NDJSON files: one item per line, with a pretty-printed JSON preview.
 
-<!-- TODO: demo video/gif -->
+![demo](assets/demo.gif)
 
 ## Requirements
 
